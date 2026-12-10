@@ -4,7 +4,7 @@ This is the **receiver** program (wind door 2). It picks up the tilt readings se
 
 ## ⬇️ Download the file
 
-**[Download microbit-wind-door-2.hex](https://github.com/abhijithgiridhar/microbit-wind-door-receiver/raw/main/microbit-wind-door-2.hex)**
+**[Download microbit-wind-door-2.hex](https://github.com/abhijithgiridhar/wind/raw/main/microbit-wind-door-2.hex)**
 
 Save it somewhere easy to find, like the Desktop.
 
@@ -30,20 +30,3 @@ If the micro:bits are labelled with a different group number:
 3. The sender (wind door 1) must use the same number. If it doesn't, change it in the sender's code and download it to that micro:bit too.
 
 If the numbers don't match, the graph will stay empty.
-
-## Pressed Download by accident?
-
-That's fine. Because you opened *this* file in step 2, Download just puts the same receiver program back onto the micro:bit. Make sure the radio group number is right first (step 3).
-
-Don't press Download while a **blank** project is open. That would replace the receiver program with an empty one. If it happens, drag the .hex file in again and press Download.
-
-## What the code looks like
-
-![Receiver code](receiver-code.png)
-
-## If the graph doesn't show up
-
-- **No "Show data Device" button:** the micro:bit isn't connected yet. Repeat step 5.
-- **Popup shows no micro:bit:** try a different USB cable (some only charge) or another USB port.
-- **Graph is flat or empty:** check that both micro:bits use the same radio group and that the sender has power.
-- **Connect device fails:** the school laptop may block USB access in the browser. Try another laptop or ask IT.
